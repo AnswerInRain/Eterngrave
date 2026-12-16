@@ -26,7 +26,7 @@ import { pluginCustomCopyButton } from "./src/plugins/expressive-code/custom-cop
 
 // https://astro.build/config
 export default defineConfig({
-	site: "https://eterngrave.pages.dev/",
+	site: "https://eterngrave.littlewhite-blog.workers.dev/",
 	base: "/",
 	trailingSlash: "always",
 	integrations: [

@@ -2,10 +2,10 @@
 
 基于 [Fuwari](https://github.com/saicaca/fuwari)（Astro 5 + Svelte + Tailwind CSS）构建的个人博客。
 
-- 站点地址：https://eterngrave.pages.dev/
+- 站点地址：https://eterngrave.littlewhite-blog.workers.dev/
 - 自定义配置：`src/config.ts`
 - 文章目录：`src/content/posts/`
-- 部署平台：Cloudflare Pages
+- 部署平台：Cloudflare Workers（静态资源，wrangler 配置见 `wrangler.jsonc`）
 
 ## 本地开发
 
