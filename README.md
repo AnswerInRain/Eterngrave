@@ -1,4 +1,4 @@
-# Eterngrave
+# 白昼尽头
 
 基于 [Fuwari](https://github.com/saicaca/fuwari)（Astro 5 + Svelte + Tailwind CSS）构建的个人博客。
 
